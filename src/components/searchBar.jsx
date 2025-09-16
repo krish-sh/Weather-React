@@ -12,20 +12,21 @@ function SearchBar() {
           className="w-80 h-30 object-cover  select-none"
         />
 
-        <form className="relative flex items-center justify-between w-full max-w-md  rounded-lg  ">
+        <form className="bg-white relative flex items-center w-full max-w-md rounded-lg shadow-md ">
           <img
             src={search}
             alt="search"
-            className="absolute left-3 w-4 h-4 text-gray-400 select-none"
+            className="absolute w-4 h-4 left-3 select-none text-gray-600 "
           />
           <input
             type="text"
             placeholder="Search.."
-            className="w-full py-2 pl-10 pr-4 text-sm bg-white text-gray-800 placeholder:text-gray-600 border-none rounded-lg outline-none"
+            className="w-full border-none py-2 pl-10 pr-4 text-sm text-gray-700 placeholder:gray-400 rounded-lg outline-none"
           />
-          <button className="text-white bg-gray-400 px-5 py-2  ">Search</button>
+          <button className="text-white bg-gray-400 px-5 py-2">Search</button>
         </form>
       </div>
+      2
     </div>
   );
 }
