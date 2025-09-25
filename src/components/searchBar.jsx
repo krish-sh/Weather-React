@@ -1,6 +1,7 @@
 import React from "react";
 import weather1 from "../assets/weather1.png";
 import search from "../assets/search.png";
+import map from "../assets/map.png";
 
 function SearchBar() {
   return (
@@ -12,7 +13,7 @@ function SearchBar() {
           className="w-80 h-30 object-cover  select-none"
         />
 
-        <form className="bg-white relative flex items-center w-full max-w-md rounded-lg shadow-md ">
+        <form className="bg-white relative flex items-center w-full max-w-md  shadow-md ">
           <img
             src={search}
             alt="search"
@@ -25,8 +26,11 @@ function SearchBar() {
           />
           <button className="text-white bg-gray-400 px-5 py-2">Search</button>
         </form>
+        <div className="flex items-center bg-green-600 gap-3  px-4 text-lg font-medium text-white rounded cursor-pointer">
+          <img src={map} alt="location" className="w-10 p-1"/>
+          <p>Current location</p>
+        </div>
       </div>
-      2
     </div>
   );
 }
