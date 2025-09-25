@@ -1,5 +1,6 @@
 import React from "react";
 import sun from "../assets/sun.png";
+import Clock from "./Clock";
 
 export default function CityandTime() {
   return (
@@ -10,6 +11,7 @@ export default function CityandTime() {
           Gurdaspur
         </h1>
         <img src={sun} alt="Weather" className="w-15 select-none" />
+        <Clock />
       </div>
     </div>
   );
