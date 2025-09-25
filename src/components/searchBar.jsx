@@ -24,7 +24,7 @@ function SearchBar() {
             placeholder="Search.."
             className="w-full border-none py-2 pl-10 pr-4 text-sm text-gray-700 placeholder:gray-400 rounded-lg outline-none"
           />
-          <button className="text-white bg-gray-400 px-5 py-2">Search</button>
+          <button className="text-white bg-blue-500 px-5 py-2">Search</button>
         </form>
         <div className="flex items-center bg-green-600 gap-3  px-4 text-lg font-medium text-white rounded cursor-pointer">
           <img src={map} alt="location" className="w-10 p-1"/>
